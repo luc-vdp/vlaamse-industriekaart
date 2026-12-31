@@ -1,0 +1,9 @@
+[project]
+name = "vlaamse-industriekaart"
+version = "0.1.0"
+description = "Visualisatie van Vlaamse productiebedrijven op een kaart van België"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib",
+    "basemap",
+]
